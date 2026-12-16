@@ -1,27 +1,27 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-16T01:14:50.996336+00:00",
+    "generated_at_utc": "2026-12-16T15:59:48.094818+00:00",
     "today_utc": "2026-12-16",
     "source": "ClinicalTrials.gov API v2",
     "automatic_window_start": "2026-10-17",
     "automatic_window_end": "2027-08-13",
-    "api_total_before_local_date_filter": 2596,
-    "visible_trial_count": 2458,
+    "api_total_before_local_date_filter": 2601,
+    "visible_trial_count": 2463,
     "manual_entry_count": 0,
     "unmatched_manual_ncts": [],
     "note": "Primary completion is not the same as a public topline readout date. Use manual_catalysts.csv to add company-guided readout timing.",
     "guidance_scan": {
-      "generated_at_utc": "2026-12-16T01:17:24.015806+00:00",
+      "generated_at_utc": "2026-12-16T16:02:20.417926+00:00",
       "sec_enabled": true,
       "sec_user_agent_configured": true,
       "sec_company_association_count": 10348,
       "scan_window_days_back": 45,
       "scan_window_days_forward": 180,
-      "trials_in_guidance_window": 1733,
+      "trials_in_guidance_window": 1739,
       "trials_mapped_to_public_company": 395,
       "sec_companies_scanned": 40,
       "ir_sites_scanned": 0,
-      "source_documents_checked": 281,
+      "source_documents_checked": 282,
       "candidate_match_count": 51,
       "trials_needing_human_review": 24,
       "errors": [],
@@ -204,69 +204,6 @@
       "last_update_posted": "",
       "has_results": false,
       "url": "https://clinicaltrials.gov/study/NCT04262466",
-      "ticker": "",
-      "company": "",
-      "expected_readout": "",
-      "expected_readout_date": "",
-      "readout_confidence": "",
-      "source_url": "",
-      "notes": "",
-      "verified_readout": false,
-      "auto_company": null,
-      "guidance_candidates": [],
-      "guidance_candidate_count": 0,
-      "needs_guidance_review": false,
-      "guidance_scan_status": "outside_scan_window"
-    },
-    {
-      "nct": "NCT04291105",
-      "title": "Phase 2 Trial of Voyager V1 in Combination With Cemiplimab in Cancer Patients",
-      "official_title": "Phase 2 Trial of Voyager VI (Vesicular Stomatitis Virus Expressing NIS and Human Interferon Beta, VV1), in Combination With Cemiplimab in Patients With Select Solid Tumors",
-      "sponsor": "Vyriad, Inc.",
-      "sponsor_class": "INDUSTRY",
-      "phase": [
-        "PHASE2"
-      ],
-      "status": "ACTIVE_NOT_RECRUITING",
-      "enrollment": 87,
-      "enrollment_type": "ESTIMATED",
-      "conditions": [
-        "Melanoma",
-        "Head and Neck Squamous Cell Carcinoma",
-        "Colo-rectal Cancer"
-      ],
-      "interventions": [
-        {
-          "name": "VV1",
-          "type": "BIOLOGICAL",
-          "description": "VV1 is to be administered on Day 1 and every 3 weeks as long as there is clinical benefit"
-        },
-        {
-          "name": "Cemiplimab",
-          "type": "BIOLOGICAL",
-          "description": "Cemiplimab should be given on Day 8 of Cycle 1 (28 days) and then Day 1 of each subsequent 21-day cycle."
-        }
-      ],
-      "primary_outcomes": [
-        {
-          "measure": "Objective response rate (ORR) per imaging assessment",
-          "description": "Percentage of participants with objective response is assessed every six weeks from Cycle 1 Day 1 through disease progression, by investigator review based on RECIST version 1.1",
-          "timeframe": "within 24 months"
-        }
-      ],
-      "allocation": "NON_RANDOMIZED",
-      "intervention_model": "PARALLEL",
-      "primary_purpose": "TREATMENT",
-      "masking": "NONE",
-      "primary_completion": "2026-10",
-      "primary_completion_type": "ESTIMATED",
-      "primary_completion_precision": "MONTH",
-      "primary_completion_start": "2026-10-01",
-      "primary_completion_end": "2026-10-31",
-      "days_to_primary_completion": -61,
-      "last_update_posted": "",
-      "has_results": false,
-      "url": "https://clinicaltrials.gov/study/NCT04291105",
       "ticker": "",
       "company": "",
       "expected_readout": "",
@@ -10320,67 +10257,6 @@
       "guidance_scan_status": "scanned_no_match"
     },
     {
-      "nct": "NCT04640142",
-      "title": "Study to Evaluate the Pharmacokinetics, Efficacy, Tolerability, and Safety of Subcutaneous Human Immunoglobulin (Newnorm) in Patients With Primary Immunodeficiency Diseases",
-      "official_title": "Prospective, Open-label, Single-arm, Multicentre Phase 3 Study to Evaluate the Pharmacokinetics, Efficacy, Tolerability, and Safety of Subcutaneous Human Immunoglobulin (Newnorm) in Patients With Primary Immunodeficiency Diseases",
-      "sponsor": "Octapharma",
-      "sponsor_class": "INDUSTRY",
-      "phase": [
-        "PHASE3"
-      ],
-      "status": "ACTIVE_NOT_RECRUITING",
-      "enrollment": 50,
-      "enrollment_type": "ACTUAL",
-      "conditions": [
-        "Primary Immune Deficiency"
-      ],
-      "interventions": [
-        {
-          "name": "Newnorm",
-          "type": "BIOLOGICAL",
-          "description": "Newnorm is a 20% human normal immunoglobulin for SC infusion."
-        }
-      ],
-      "primary_outcomes": [
-        {
-          "measure": "Rate of Serious Bacterial Infections",
-          "description": "Rate of SBIs (defined as bacteraemia/sepsis, bacterial meningitis, osteomyelitis/septic arthritis, bacterial pneumonia, and visceral abscess) per person-year on treatment.",
-          "timeframe": "52 weeks"
-        },
-        {
-          "measure": "Average total IgG concentration",
-          "description": "Average total IgG concentration (Cav) on steadystate dosing.",
-          "timeframe": "16 weeks"
-        }
-      ],
-      "allocation": "NA",
-      "intervention_model": "SINGLE_GROUP",
-      "primary_purpose": "TREATMENT",
-      "masking": "NONE",
-      "primary_completion": "2026-11",
-      "primary_completion_type": "ESTIMATED",
-      "primary_completion_precision": "MONTH",
-      "primary_completion_start": "2026-11-01",
-      "primary_completion_end": "2026-11-30",
-      "days_to_primary_completion": -31,
-      "last_update_posted": "",
-      "has_results": false,
-      "url": "https://clinicaltrials.gov/study/NCT04640142",
-      "ticker": "",
-      "company": "",
-      "expected_readout": "",
-      "expected_readout_date": "",
-      "readout_confidence": "",
-      "source_url": "",
-      "notes": "",
-      "verified_readout": false,
-      "auto_company": null,
-      "guidance_candidates": [],
-      "guidance_candidate_count": 0,
-      "needs_guidance_review": false,
-      "guidance_scan_status": "company_not_mapped"
-    },
-    {
       "nct": "NCT04800874",
       "title": "Study of BBP-418 in Patients With LGMD2I",
       "official_title": "An Open Label Phase 2 Study of BBP-418 in Patients With Limb Girdle Muscular Dystrophy Type 2I (MLB-01-003)",
@@ -12175,62 +12051,6 @@
       "guidance_candidate_count": 0,
       "needs_guidance_review": false,
       "guidance_scan_status": "scanned_no_match"
-    },
-    {
-      "nct": "NCT06496243",
-      "title": "Impact of Obicetrapib and Obicetrapib Plus Repatha on Lp(a) Levels",
-      "official_title": "A Phase 2 Study to Evaluate the Effect of Obicetrapib Alone and in Combination With Evolocumab (Repatha®) on Lipoprotein (a) in Patients With Mild Dyslipidemia: The VINCENT Study",
-      "sponsor": "NewAmsterdam Pharma",
-      "sponsor_class": "INDUSTRY",
-      "phase": [
-        "PHASE2"
-      ],
-      "status": "ACTIVE_NOT_RECRUITING",
-      "enrollment": 69,
-      "enrollment_type": "ESTIMATED",
-      "conditions": [
-        "Dyslipidemias"
-      ],
-      "interventions": [
-        {
-          "name": "obicetrapib 10 mg + obicetrapib/evolocumab 140 mg Q 2 weeks",
-          "type": "DRUG",
-          "description": "10 mg obicetrapib for 8 weeks followed by 10 mg obicetrapib/ 140 mg evolocumab (every 2 weeks) combination for 8 weeks"
-        }
-      ],
-      "primary_outcomes": [
-        {
-          "measure": "To evaluate the effect of evolocumab in combination with obicetrapib on lipoprotein (a) (Lp[a]).",
-          "description": "Lp(a) change on combination therapy",
-          "timeframe": "16 weeks from baseline; 8 weeks on combination therapy"
-        }
-      ],
-      "allocation": "NA",
-      "intervention_model": "SEQUENTIAL",
-      "primary_purpose": "TREATMENT",
-      "masking": "NONE",
-      "primary_completion": "2026-11",
-      "primary_completion_type": "ESTIMATED",
-      "primary_completion_precision": "MONTH",
-      "primary_completion_start": "2026-11-01",
-      "primary_completion_end": "2026-11-30",
-      "days_to_primary_completion": -31,
-      "last_update_posted": "",
-      "has_results": false,
-      "url": "https://clinicaltrials.gov/study/NCT06496243",
-      "ticker": "",
-      "company": "",
-      "expected_readout": "",
-      "expected_readout_date": "",
-      "readout_confidence": "",
-      "source_url": "",
-      "notes": "",
-      "verified_readout": false,
-      "auto_company": null,
-      "guidance_candidates": [],
-      "guidance_candidate_count": 0,
-      "needs_guidance_review": false,
-      "guidance_scan_status": "company_not_mapped"
     },
     {
       "nct": "NCT06529432",
@@ -14698,72 +14518,6 @@
       "last_update_posted": "",
       "has_results": false,
       "url": "https://clinicaltrials.gov/study/NCT07551739",
-      "ticker": "",
-      "company": "",
-      "expected_readout": "",
-      "expected_readout_date": "",
-      "readout_confidence": "",
-      "source_url": "",
-      "notes": "",
-      "verified_readout": false,
-      "auto_company": null,
-      "guidance_candidates": [],
-      "guidance_candidate_count": 0,
-      "needs_guidance_review": false,
-      "guidance_scan_status": "company_not_mapped"
-    },
-    {
-      "nct": "NCT07578363",
-      "title": "An Investigation of FID 123472 Ophthalmic Solution to Vehicle for the Reduction of Ocular Redness in Adults",
-      "official_title": "A Multicenter, Randomized, Vehicle-Controlled Evaluation of the Efficacy and Safety of FID 123472 Ophthalmic Solution for the Reduction of Ocular Redness in Adult Subjects",
-      "sponsor": "Alcon Research",
-      "sponsor_class": "INDUSTRY",
-      "phase": [
-        "PHASE3"
-      ],
-      "status": "RECRUITING",
-      "enrollment": 178,
-      "enrollment_type": "ESTIMATED",
-      "conditions": [
-        "Ocular Hyperemia"
-      ],
-      "interventions": [
-        {
-          "name": "Apraclonidine Ophthalmic Solution, 0.125% Unit Dose Preservative Free",
-          "type": "DRUG",
-          "description": "Investigational ophthalmic solution applied topically to the eye in a unit dose preservative free formulation"
-        },
-        {
-          "name": "Vehicle",
-          "type": "DRUG",
-          "description": "Inactive ingredients of FID 123472 applied topically to the eye as an ophthalmic solution in a unit dose preservative free formulation"
-        }
-      ],
-      "primary_outcomes": [
-        {
-          "measure": "Change from baseline in investigator-assessed ocular redness at 15 minutes post-instillation on Day 1",
-          "description": "Ocular redness will be assessed by the investigator and recorded per the Ora Calibra® Ocular Hyperemia Scale, which ranges from 0 to 4 in half-point increments (0.0 = none; 1.0 = mild redness; 2.0 = moderate redness; 3.0 = severe redness; and 4.0 = extremely severe redness). Change from baseline, calculated as post-instillation minus baseline score, can range between -4 and +2.5. Positive values indicate increased ocular redness (worsening), zero indicates no change, and negative values indicate improvement (decrease in severity). This is a co-primary endpoint.",
-          "timeframe": "Baseline (Day 1 pretreatment); 15 minutes post-instillation (Day 1)"
-        },
-        {
-          "measure": "Change from baseline in investigator-assessed ocular redness at 600 minutes post-instillation on Day 1",
-          "description": "Ocular redness will be assessed by the investigator and recorded per the Ora Calibra® Ocular Hyperemia Scale, which ranges from 0 to 4 in half-point increments (0.0 = none; 1.0 = mild redness; 2.0 = moderate redness; 3.0 = severe redness; and 4.0 = extremely severe redness). Change from baseline, calculated as post-instillation minus baseline score, can range between -4 and +2.5. Positive values indicate increased ocular redness (worsening), zero indicates no change, and negative values indicate improvement (decrease in severity). This is a co-primary endpoint.",
-          "timeframe": "Baseline (Day 1 pretreatment); 600 minutes post-instillation (Day 1)"
-        }
-      ],
-      "allocation": "RANDOMIZED",
-      "intervention_model": "PARALLEL",
-      "primary_purpose": "TREATMENT",
-      "masking": "DOUBLE",
-      "primary_completion": "2026-11",
-      "primary_completion_type": "ESTIMATED",
-      "primary_completion_precision": "MONTH",
-      "primary_completion_start": "2026-11-01",
-      "primary_completion_end": "2026-11-30",
-      "days_to_primary_completion": -31,
-      "last_update_posted": "",
-      "has_results": false,
-      "url": "https://clinicaltrials.gov/study/NCT07578363",
       "ticker": "",
       "company": "",
       "expected_readout": "",
@@ -18398,6 +18152,72 @@
       "guidance_scan_status": "scanned_no_match"
     },
     {
+      "nct": "NCT06402838",
+      "title": "A Study to Evaluate the Safety and Biomarker Effects of RO7269162 in Participants at Risk for or at the Prodromal Stage of Alzheimer's Disease (AD)",
+      "official_title": "A Phase IIa, Randomized, Double-Blind, Placebo-Controlled, Multiple Dose, Multicenter, Parallel-Group Study to Investigate the Safety, Tolerability, and the Effect of RO7269162 on Amyloid and Non-Amyloid Disease-Related Biomarkers Following Daily Oral Administration in Participants at Risk for or at the Prodromal Stage of Alzheimer's Disease",
+      "sponsor": "Hoffmann-La Roche",
+      "sponsor_class": "INDUSTRY",
+      "phase": [
+        "PHASE2"
+      ],
+      "status": "COMPLETED",
+      "enrollment": 256,
+      "enrollment_type": "ACTUAL",
+      "conditions": [
+        "Alzheimer's Disease"
+      ],
+      "interventions": [
+        {
+          "name": "RO7269162",
+          "type": "DRUG",
+          "description": "Participants will receive daily doses (one of three dose levels) of RO7269162 for up to 72 weeks."
+        },
+        {
+          "name": "Placebo",
+          "type": "DRUG",
+          "description": "Participants will receive daily doses of placebo for up to 72 weeks."
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence of adverse events (AEs)",
+          "description": "",
+          "timeframe": "up to week 72"
+        },
+        {
+          "measure": "Change from baseline in brain amyloid load, as measured by amyloid positron emission tomography ( PET) scan",
+          "description": "",
+          "timeframe": "Baseline to Week 72"
+        }
+      ],
+      "allocation": "RANDOMIZED",
+      "intervention_model": "PARALLEL",
+      "primary_purpose": "TREATMENT",
+      "masking": "TRIPLE",
+      "primary_completion": "2026-11-17",
+      "primary_completion_type": "ACTUAL",
+      "primary_completion_precision": "DAY",
+      "primary_completion_start": "2026-11-17",
+      "primary_completion_end": "2026-11-17",
+      "days_to_primary_completion": -29,
+      "last_update_posted": "",
+      "has_results": false,
+      "url": "https://clinicaltrials.gov/study/NCT06402838",
+      "ticker": "",
+      "company": "",
+      "expected_readout": "",
+      "expected_readout_date": "",
+      "readout_confidence": "",
+      "source_url": "",
+      "notes": "",
+      "verified_readout": false,
+      "auto_company": null,
+      "guidance_candidates": [],
+      "guidance_candidate_count": 0,
+      "needs_guidance_review": false,
+      "guidance_scan_status": "company_not_mapped"
+    },
+    {
       "nct": "NCT06894511",
       "title": "An Open-label Study of Lutetium (177Lu) Vipivotide Tetraxetan (AAA617) in Combination With ARPI Versus AAA617 in PSMA Positive First-line mCRPC",
       "official_title": "A Phase II, Open-label, Multi-Center, Randomized Study of Combination of Lutetium (177Lu) Vipivotide Tetraxetan (AAA617) and Androgen Receptor Pathway Inhibitor (ARPI) vs. Lutetium (177Lu) Vipivotide Tetraxetan (AAA617) in First-line Treatment of Patients With Prostate-Specific Membrane Antigen (PSMA)-Positive Progressive Metastatic Castration Resistant Prostate Cancer (mCRPC)",
@@ -18911,72 +18731,6 @@
       "guidance_scan_status": "company_not_mapped"
     },
     {
-      "nct": "NCT06402838",
-      "title": "A Study to Evaluate the Safety and Biomarker Effects of RO7269162 in Participants at Risk for or at the Prodromal Stage of Alzheimer's Disease (AD)",
-      "official_title": "A Phase IIa, Randomized, Double-Blind, Placebo-Controlled, Multiple Dose, Multicenter, Parallel-Group Study to Investigate the Safety, Tolerability, and the Effect of RO7269162 on Amyloid and Non-Amyloid Disease-Related Biomarkers Following Daily Oral Administration in Participants at Risk for or at the Prodromal Stage of Alzheimer's Disease",
-      "sponsor": "Hoffmann-La Roche",
-      "sponsor_class": "INDUSTRY",
-      "phase": [
-        "PHASE2"
-      ],
-      "status": "ACTIVE_NOT_RECRUITING",
-      "enrollment": 256,
-      "enrollment_type": "ACTUAL",
-      "conditions": [
-        "Alzheimer's Disease"
-      ],
-      "interventions": [
-        {
-          "name": "RO7269162",
-          "type": "DRUG",
-          "description": "Participants will receive daily doses (one of three dose levels) of RO7269162 for up to 72 weeks."
-        },
-        {
-          "name": "Placebo",
-          "type": "DRUG",
-          "description": "Participants will receive daily doses of placebo for up to 72 weeks."
-        }
-      ],
-      "primary_outcomes": [
-        {
-          "measure": "Incidence of adverse events (AEs)",
-          "description": "",
-          "timeframe": "up to week 72"
-        },
-        {
-          "measure": "Change from baseline in brain amyloid load, as measured by amyloid positron emission tomography ( PET) scan",
-          "description": "",
-          "timeframe": "Baseline to Week 72"
-        }
-      ],
-      "allocation": "RANDOMIZED",
-      "intervention_model": "PARALLEL",
-      "primary_purpose": "TREATMENT",
-      "masking": "TRIPLE",
-      "primary_completion": "2026-11-19",
-      "primary_completion_type": "ESTIMATED",
-      "primary_completion_precision": "DAY",
-      "primary_completion_start": "2026-11-19",
-      "primary_completion_end": "2026-11-19",
-      "days_to_primary_completion": -27,
-      "last_update_posted": "",
-      "has_results": false,
-      "url": "https://clinicaltrials.gov/study/NCT06402838",
-      "ticker": "",
-      "company": "",
-      "expected_readout": "",
-      "expected_readout_date": "",
-      "readout_confidence": "",
-      "source_url": "",
-      "notes": "",
-      "verified_readout": false,
-      "auto_company": null,
-      "guidance_candidates": [],
-      "guidance_candidate_count": 0,
-      "needs_guidance_review": false,
-      "guidance_scan_status": "company_not_mapped"
-    },
-    {
       "nct": "NCT07230860",
       "title": "A Study of JNJ-95597528 in Participants With Moderate to Severe Atopic Dermatitis",
       "official_title": "A Phase 2b, Multicenter, Randomized, Double-blind, Placebo-Controlled, Dose-Ranging Study to Evaluate the Efficacy and Safety of JNJ-95597528 for the Treatment of Adult Participants With Moderate to Severe Atopic Dermatitis",
@@ -19312,6 +19066,72 @@
       "guidance_scan_status": "matches_found"
     },
     {
+      "nct": "NCT07578363",
+      "title": "An Investigation of FID 123472 Ophthalmic Solution to Vehicle for the Reduction of Ocular Redness in Adults",
+      "official_title": "A Multicenter, Randomized, Vehicle-Controlled Evaluation of the Efficacy and Safety of FID 123472 Ophthalmic Solution for the Reduction of Ocular Redness in Adult Subjects",
+      "sponsor": "Alcon Research",
+      "sponsor_class": "INDUSTRY",
+      "phase": [
+        "PHASE3"
+      ],
+      "status": "ACTIVE_NOT_RECRUITING",
+      "enrollment": 194,
+      "enrollment_type": "ACTUAL",
+      "conditions": [
+        "Ocular Hyperemia"
+      ],
+      "interventions": [
+        {
+          "name": "Apraclonidine Ophthalmic Solution, 0.125% Unit Dose Preservative Free",
+          "type": "DRUG",
+          "description": "Investigational ophthalmic solution applied topically to the eye in a unit dose preservative free formulation"
+        },
+        {
+          "name": "Vehicle",
+          "type": "DRUG",
+          "description": "Inactive ingredients of FID 123472 applied topically to the eye as an ophthalmic solution in a unit dose preservative free formulation"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change from baseline in investigator-assessed ocular redness at 15 minutes post-instillation on Day 1",
+          "description": "Ocular redness will be assessed by the investigator and recorded per the Ora Calibra® Ocular Hyperemia Scale, which ranges from 0 to 4 in half-point increments (0.0 = none; 1.0 = mild redness; 2.0 = moderate redness; 3.0 = severe redness; and 4.0 = extremely severe redness). Change from baseline, calculated as post-instillation minus baseline score, can range between -4 and +2.5. Positive values indicate increased ocular redness (worsening), zero indicates no change, and negative values indicate improvement (decrease in severity). This is a co-primary endpoint.",
+          "timeframe": "Baseline (Day 1 pretreatment); 15 minutes post-instillation (Day 1)"
+        },
+        {
+          "measure": "Change from baseline in investigator-assessed ocular redness at 600 minutes post-instillation on Day 1",
+          "description": "Ocular redness will be assessed by the investigator and recorded per the Ora Calibra® Ocular Hyperemia Scale, which ranges from 0 to 4 in half-point increments (0.0 = none; 1.0 = mild redness; 2.0 = moderate redness; 3.0 = severe redness; and 4.0 = extremely severe redness). Change from baseline, calculated as post-instillation minus baseline score, can range between -4 and +2.5. Positive values indicate increased ocular redness (worsening), zero indicates no change, and negative values indicate improvement (decrease in severity). This is a co-primary endpoint.",
+          "timeframe": "Baseline (Day 1 pretreatment); 600 minutes post-instillation (Day 1)"
+        }
+      ],
+      "allocation": "RANDOMIZED",
+      "intervention_model": "PARALLEL",
+      "primary_purpose": "TREATMENT",
+      "masking": "DOUBLE",
+      "primary_completion": "2026-11-20",
+      "primary_completion_type": "ACTUAL",
+      "primary_completion_precision": "DAY",
+      "primary_completion_start": "2026-11-20",
+      "primary_completion_end": "2026-11-20",
+      "days_to_primary_completion": -26,
+      "last_update_posted": "",
+      "has_results": false,
+      "url": "https://clinicaltrials.gov/study/NCT07578363",
+      "ticker": "",
+      "company": "",
+      "expected_readout": "",
+      "expected_readout_date": "",
+      "readout_confidence": "",
+      "source_url": "",
+      "notes": "",
+      "verified_readout": false,
+      "auto_company": null,
+      "guidance_candidates": [],
+      "guidance_candidate_count": 0,
+      "needs_guidance_review": false,
+      "guidance_scan_status": "company_not_mapped"
+    },
+    {
       "nct": "NCT07124221",
       "title": "A Phase III Clinical Study of Cabergoline Tablets Compared With Bromocriptine Mesylate Tablets",
       "official_title": "A Randomized, Double-blind, Double-dummy, Positive Controlled, Multicenter Clinical Study to Evaluate the Efficacy and Safety of Cabergoline Tablets Compared With Bromocriptine Mesylate Tablets in Female Patients With Hyperprolactinemia",
@@ -19505,6 +19325,67 @@
       "last_update_posted": "",
       "has_results": false,
       "url": "https://clinicaltrials.gov/study/NCT07533786",
+      "ticker": "",
+      "company": "",
+      "expected_readout": "",
+      "expected_readout_date": "",
+      "readout_confidence": "",
+      "source_url": "",
+      "notes": "",
+      "verified_readout": false,
+      "auto_company": null,
+      "guidance_candidates": [],
+      "guidance_candidate_count": 0,
+      "needs_guidance_review": false,
+      "guidance_scan_status": "company_not_mapped"
+    },
+    {
+      "nct": "NCT04640142",
+      "title": "Study to Evaluate the Pharmacokinetics, Efficacy, Tolerability, and Safety of Subcutaneous Human Immunoglobulin (Newnorm) in Patients With Primary Immunodeficiency Diseases",
+      "official_title": "Prospective, Open-label, Single-arm, Multicentre Phase 3 Study to Evaluate the Pharmacokinetics, Efficacy, Tolerability, and Safety of Subcutaneous Human Immunoglobulin (Newnorm) in Patients With Primary Immunodeficiency Diseases",
+      "sponsor": "Octapharma",
+      "sponsor_class": "INDUSTRY",
+      "phase": [
+        "PHASE3"
+      ],
+      "status": "COMPLETED",
+      "enrollment": 50,
+      "enrollment_type": "ACTUAL",
+      "conditions": [
+        "Primary Immune Deficiency"
+      ],
+      "interventions": [
+        {
+          "name": "Newnorm",
+          "type": "BIOLOGICAL",
+          "description": "Newnorm is a 20% human normal immunoglobulin for SC infusion."
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Rate of Serious Bacterial Infections",
+          "description": "Rate of SBIs (defined as bacteraemia/sepsis, bacterial meningitis, osteomyelitis/septic arthritis, bacterial pneumonia, and visceral abscess) per person-year on treatment.",
+          "timeframe": "52 weeks"
+        },
+        {
+          "measure": "Average total IgG concentration",
+          "description": "Average total IgG concentration (Cav) on steadystate dosing.",
+          "timeframe": "16 weeks"
+        }
+      ],
+      "allocation": "NA",
+      "intervention_model": "SINGLE_GROUP",
+      "primary_purpose": "TREATMENT",
+      "masking": "NONE",
+      "primary_completion": "2026-11-23",
+      "primary_completion_type": "ACTUAL",
+      "primary_completion_precision": "DAY",
+      "primary_completion_start": "2026-11-23",
+      "primary_completion_end": "2026-11-23",
+      "days_to_primary_completion": -23,
+      "last_update_posted": "",
+      "has_results": false,
+      "url": "https://clinicaltrials.gov/study/NCT04640142",
       "ticker": "",
       "company": "",
       "expected_readout": "",
@@ -36055,77 +35936,6 @@
       "guidance_scan_status": "company_not_mapped"
     },
     {
-      "nct": "NCT06767527",
-      "title": "AK112 or Placebo Plus Nab-Paclitaxel as First-line Treatment in Inoperable Locally Advanced/ Metastatic Triple-negative Breast Cancer",
-      "official_title": "A Randomized, Controlled, Multi-center Phase III Clinical Study of AK112 Plus Nab-paclitaxel Versus Placebo Plus Nab-paclitaxel as First-line Treatment for Locally Advanced Unresectable or Metastatic Triple-negative Breast Cancer",
-      "sponsor": "Akeso",
-      "sponsor_class": "INDUSTRY",
-      "phase": [
-        "PHASE3"
-      ],
-      "status": "RECRUITING",
-      "enrollment": 416,
-      "enrollment_type": "ESTIMATED",
-      "conditions": [
-        "Triple-Negative Breast Cancer (TNBC)"
-      ],
-      "interventions": [
-        {
-          "name": "AK112",
-          "type": "DRUG",
-          "description": "AK112 via intravenous (IV) infusion"
-        },
-        {
-          "name": "Nab-paclitaxel",
-          "type": "DRUG",
-          "description": "Nab-Paclitaxel 100mg/m2 via IV infusion on Days 1, 8, and 15 of each 28-day cycle"
-        },
-        {
-          "name": "Placebo",
-          "type": "DRUG",
-          "description": "Placebo via IV infusion"
-        }
-      ],
-      "primary_outcomes": [
-        {
-          "measure": "PFS assessed by IRRC",
-          "description": "Progression-Free Survival (PFS) assessed by Independent Radiologic Review Committee (IRRC)",
-          "timeframe": "Up to approximately 2 years"
-        },
-        {
-          "measure": "OS",
-          "description": "Overall survival (OS) is defined as the time from randomization to death due to any cause",
-          "timeframe": "Up to approximately 4 years"
-        }
-      ],
-      "allocation": "RANDOMIZED",
-      "intervention_model": "PARALLEL",
-      "primary_purpose": "TREATMENT",
-      "masking": "QUADRUPLE",
-      "primary_completion": "2026-12",
-      "primary_completion_type": "ESTIMATED",
-      "primary_completion_precision": "MONTH",
-      "primary_completion_start": "2026-12-01",
-      "primary_completion_end": "2026-12-31",
-      "days_to_primary_completion": 0,
-      "last_update_posted": "",
-      "has_results": false,
-      "url": "https://clinicaltrials.gov/study/NCT06767527",
-      "ticker": "",
-      "company": "",
-      "expected_readout": "",
-      "expected_readout_date": "",
-      "readout_confidence": "",
-      "source_url": "",
-      "notes": "",
-      "verified_readout": false,
-      "auto_company": null,
-      "guidance_candidates": [],
-      "guidance_candidate_count": 0,
-      "needs_guidance_review": false,
-      "guidance_scan_status": "company_not_mapped"
-    },
-    {
       "nct": "NCT06817096",
       "title": "Efficacy and Safety of Nitazoxanide 600 Mg in the Outpatient Treatment of COVID-19 and Influenza",
       "official_title": "Phase 3, Multicenter, Parallel, Randomized, Single-blind, Placebo-controlled Clinical Trial to Evaluate the Efficacy and Safety of Nitazoxanide 600 Mg Administered Twice Daily, in the Outpatient Treatment of COVID-19 and Influenza",
@@ -37539,136 +37349,6 @@
       "last_update_posted": "",
       "has_results": false,
       "url": "https://clinicaltrials.gov/study/NCT06942767",
-      "ticker": "",
-      "company": "",
-      "expected_readout": "",
-      "expected_readout_date": "",
-      "readout_confidence": "",
-      "source_url": "",
-      "notes": "",
-      "verified_readout": false,
-      "auto_company": null,
-      "guidance_candidates": [],
-      "guidance_candidate_count": 0,
-      "needs_guidance_review": false,
-      "guidance_scan_status": "company_not_mapped"
-    },
-    {
-      "nct": "NCT06943820",
-      "title": "AK129 Combination Therapy for Advanced Solid Tumors",
-      "official_title": "A Phase Ib/II Study of Anti-PD-1/LAG-3 Bispecific Antibody AK129 Combinations in Advanced Solid Tumors",
-      "sponsor": "Akeso",
-      "sponsor_class": "INDUSTRY",
-      "phase": [
-        "PHASE1",
-        "PHASE2"
-      ],
-      "status": "RECRUITING",
-      "enrollment": 230,
-      "enrollment_type": "ESTIMATED",
-      "conditions": [
-        "Non-small Cell Lung Cancer Stage IIIB/IV",
-        "Head and Neck Squamous Cell Carcinoma (HNSCC)",
-        "Colorectal Adenocarcinoma",
-        "Advanced Solid Tumors"
-      ],
-      "interventions": [
-        {
-          "name": "AK129(dose 1)",
-          "type": "DRUG",
-          "description": "IV infusion"
-        },
-        {
-          "name": "Pemetrexed",
-          "type": "DRUG",
-          "description": "IV infusion;500mg/m2"
-        },
-        {
-          "name": "Paclitaxel",
-          "type": "DRUG",
-          "description": "IV infusion;175mg/m2"
-        },
-        {
-          "name": "Carboplatin",
-          "type": "DRUG",
-          "description": "IV infusion;AUC 5"
-        },
-        {
-          "name": "AK129(dose 2)",
-          "type": "DRUG",
-          "description": "IV infusion"
-        },
-        {
-          "name": "Docetaxel",
-          "type": "DRUG",
-          "description": "IV infusion;75mg/m2"
-        },
-        {
-          "name": "Cis-platinum",
-          "type": "DRUG",
-          "description": "IV infusion;100 mg/m2"
-        },
-        {
-          "name": "5-FU (5-fluorouracil)",
-          "type": "DRUG",
-          "description": "IV infusion;1000 mg/m2"
-        },
-        {
-          "name": "Cetuximab",
-          "type": "DRUG",
-          "description": "IV infusion;400mg/m2/ 250mg/m2"
-        },
-        {
-          "name": "Paclitaxel",
-          "type": "DRUG",
-          "description": "IV infusion;80mg/m2"
-        },
-        {
-          "name": "Docetaxel",
-          "type": "DRUG",
-          "description": "IV infusion;35mg/m2"
-        },
-        {
-          "name": "Chemotherapy",
-          "type": "DRUG",
-          "description": "IV infusion"
-        },
-        {
-          "name": "AK129(RP2D)",
-          "type": "DRUG",
-          "description": "IV infusion"
-        },
-        {
-          "name": "Penpulimab",
-          "type": "DRUG",
-          "description": "IV infusion;200mg"
-        }
-      ],
-      "primary_outcomes": [
-        {
-          "measure": "Frequency and severity of adverse events (AEs) ,Clinically significant abnormal laboratory results",
-          "description": "Frequency and severity of AEs and clinically significant abnormal laboratory results for all arms in phase Ib/II.",
-          "timeframe": "Up to approximately 2 years"
-        },
-        {
-          "measure": "Overall Response Rate (ORR)",
-          "description": "ORR is the proportion of subjects with complete response(CR) or partial response(PR) for all arms in phase II , based on RECIST v1.1.",
-          "timeframe": "Up to approximately 2 years"
-        }
-      ],
-      "allocation": "RANDOMIZED",
-      "intervention_model": "PARALLEL",
-      "primary_purpose": "TREATMENT",
-      "masking": "NONE",
-      "primary_completion": "2026-12",
-      "primary_completion_type": "ESTIMATED",
-      "primary_completion_precision": "MONTH",
-      "primary_completion_start": "2026-12-01",
-      "primary_completion_end": "2026-12-31",
-      "days_to_primary_completion": 0,
-      "last_update_posted": "",
-      "has_results": false,
-      "url": "https://clinicaltrials.gov/study/NCT06943820",
       "ticker": "",
       "company": "",
       "expected_readout": "",
@@ -41649,68 +41329,6 @@
       "guidance_scan_status": "company_not_mapped"
     },
     {
-      "nct": "NCT07499674",
-      "title": "Evaluation of the Safety and Efficacy of Abenacianine (VGT-309) to Identify Cancer in Subjects Undergoing Surgery for Cancer in the Lung",
-      "official_title": "A Phase 3, Multi-center, Randomized, Open Label Study to Evaluate the Safety and Efficacy of Abenacianine (VGT-309), a Tumor-Targeted, Activatable Fluorescent Imaging Agent, to Identify Cancer in Subjects Undergoing Surgery for Cancer in the Lung - VISUALIZE 2",
-      "sponsor": "Vergent Bioscience, Inc.",
-      "sponsor_class": "INDUSTRY",
-      "phase": [
-        "PHASE3"
-      ],
-      "status": "RECRUITING",
-      "enrollment": 132,
-      "enrollment_type": "ESTIMATED",
-      "conditions": [
-        "Lung Cancer",
-        "Lung Metastases"
-      ],
-      "interventions": [
-        {
-          "name": "Abenacianine",
-          "type": "DRUG",
-          "description": "Intravenous drug to be given by syringe pump."
-        },
-        {
-          "name": "Near Infrared (NIR) Imaging",
-          "type": "OTHER",
-          "description": "NIR imaging is a non-visible, optical technique capturing light just beyond human vision, allowing high-contrast imaging."
-        }
-      ],
-      "primary_outcomes": [
-        {
-          "measure": "Identify the proportion of participants with at least one Clinically Significant Event (CSE) as defined by:",
-          "description": "A. Intraoperative localization of one or more preoperatively identified lung lesions using abenacianine with NIR imaging when standard surgical techniques using white light with or without palpation fail to identify the lesion(s).\n\nB. Identification of one or more synchronous or occult lung lesions using abenacianine with NIR imaging when standard surgical techniques using white light with or without palpation and preoperative imaging fail to identify the lesion(s).",
-          "timeframe": "Day of Surgery"
-        }
-      ],
-      "allocation": "RANDOMIZED",
-      "intervention_model": "PARALLEL",
-      "primary_purpose": "TREATMENT",
-      "masking": "DOUBLE",
-      "primary_completion": "2026-12",
-      "primary_completion_type": "ESTIMATED",
-      "primary_completion_precision": "MONTH",
-      "primary_completion_start": "2026-12-01",
-      "primary_completion_end": "2026-12-31",
-      "days_to_primary_completion": 0,
-      "last_update_posted": "",
-      "has_results": false,
-      "url": "https://clinicaltrials.gov/study/NCT07499674",
-      "ticker": "",
-      "company": "",
-      "expected_readout": "",
-      "expected_readout_date": "",
-      "readout_confidence": "",
-      "source_url": "",
-      "notes": "",
-      "verified_readout": false,
-      "auto_company": null,
-      "guidance_candidates": [],
-      "guidance_candidate_count": 0,
-      "needs_guidance_review": false,
-      "guidance_scan_status": "company_not_mapped"
-    },
-    {
       "nct": "NCT07511361",
       "title": "Study of Efficacy and Safety of Tonlamarsen in Participants With a Recent Hospitalization and a Concurrent Episode of Acute Severe Hypertension",
       "official_title": "A Phase 2b, Randomized, Double-Blind, Placebo-Controlled, Multicenter, Two-Part Study to Evaluate the Efficacy and Safety of Tonlamarsen in Participants With a Recent Hospitalization and a Concurrent Episode of Acute Severe Hypertension",
@@ -43719,6 +43337,69 @@
       "guidance_scan_status": "company_not_mapped"
     },
     {
+      "nct": "NCT04291105",
+      "title": "Phase 2 Trial of Voyager V1 in Combination With Cemiplimab in Cancer Patients",
+      "official_title": "Phase 2 Trial of Voyager VI (Vesicular Stomatitis Virus Expressing NIS and Human Interferon Beta, VV1), in Combination With Cemiplimab in Patients With Select Solid Tumors",
+      "sponsor": "Vyriad, Inc.",
+      "sponsor_class": "INDUSTRY",
+      "phase": [
+        "PHASE2"
+      ],
+      "status": "COMPLETED",
+      "enrollment": 55,
+      "enrollment_type": "ACTUAL",
+      "conditions": [
+        "Melanoma",
+        "Head and Neck Squamous Cell Carcinoma",
+        "Colo-rectal Cancer"
+      ],
+      "interventions": [
+        {
+          "name": "VV1",
+          "type": "BIOLOGICAL",
+          "description": "VV1 is to be administered on Day 1 and every 3 weeks as long as there is clinical benefit"
+        },
+        {
+          "name": "Cemiplimab",
+          "type": "BIOLOGICAL",
+          "description": "Cemiplimab should be given on Day 8 of Cycle 1 (28 days) and then Day 1 of each subsequent 21-day cycle."
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Objective response rate (ORR) per imaging assessment",
+          "description": "Percentage of participants with objective response is assessed every six weeks from Cycle 1 Day 1 through disease progression, by investigator review based on RECIST version 1.1",
+          "timeframe": "within 24 months"
+        }
+      ],
+      "allocation": "NON_RANDOMIZED",
+      "intervention_model": "PARALLEL",
+      "primary_purpose": "TREATMENT",
+      "masking": "NONE",
+      "primary_completion": "2026-12-10",
+      "primary_completion_type": "ACTUAL",
+      "primary_completion_precision": "DAY",
+      "primary_completion_start": "2026-12-10",
+      "primary_completion_end": "2026-12-10",
+      "days_to_primary_completion": -6,
+      "last_update_posted": "",
+      "has_results": false,
+      "url": "https://clinicaltrials.gov/study/NCT04291105",
+      "ticker": "",
+      "company": "",
+      "expected_readout": "",
+      "expected_readout_date": "",
+      "readout_confidence": "",
+      "source_url": "",
+      "notes": "",
+      "verified_readout": false,
+      "auto_company": null,
+      "guidance_candidates": [],
+      "guidance_candidate_count": 0,
+      "needs_guidance_review": false,
+      "guidance_scan_status": "company_not_mapped"
+    },
+    {
       "nct": "NCT05686642",
       "title": "Efficacy and Safety of LT3001 on Treating the Acute Ischemic Stroke",
       "official_title": "A Phase II Multicenter, Randomized, Double-blind, Placebo-controlled, Parallel-group Clinical Study to Evaluate the Safety and Efficacy of LT3001 in Subjects With Acute Ischemic Stroke (AIS)",
@@ -44840,6 +44521,68 @@
       "guidance_candidate_count": 0,
       "needs_guidance_review": false,
       "guidance_scan_status": "scanned_no_match"
+    },
+    {
+      "nct": "NCT07499674",
+      "title": "Evaluation of the Safety and Efficacy of Abenacianine (VGT-309) to Identify Cancer in Subjects Undergoing Surgery for Cancer in the Lung",
+      "official_title": "A Phase 3, Multi-center, Randomized, Open Label Study to Evaluate the Safety and Efficacy of Abenacianine (VGT-309), a Tumor-Targeted, Activatable Fluorescent Imaging Agent, to Identify Cancer in Subjects Undergoing Surgery for Cancer in the Lung - VISUALIZE 2",
+      "sponsor": "Vergent Bioscience, Inc.",
+      "sponsor_class": "INDUSTRY",
+      "phase": [
+        "PHASE3"
+      ],
+      "status": "ACTIVE_NOT_RECRUITING",
+      "enrollment": 132,
+      "enrollment_type": "ESTIMATED",
+      "conditions": [
+        "Lung Cancer",
+        "Lung Metastases"
+      ],
+      "interventions": [
+        {
+          "name": "Abenacianine",
+          "type": "DRUG",
+          "description": "Intravenous drug to be given by syringe pump."
+        },
+        {
+          "name": "Near Infrared (NIR) Imaging",
+          "type": "OTHER",
+          "description": "NIR imaging is a non-visible, optical technique capturing light just beyond human vision, allowing high-contrast imaging."
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Identify the proportion of participants with at least one Clinically Significant Event (CSE) as defined by:",
+          "description": "A. Intraoperative localization of one or more preoperatively identified lung lesions using abenacianine with NIR imaging when standard surgical techniques using white light with or without palpation fail to identify the lesion(s).\n\nB. Identification of one or more synchronous or occult lung lesions using abenacianine with NIR imaging when standard surgical techniques using white light with or without palpation and preoperative imaging fail to identify the lesion(s).",
+          "timeframe": "Day of Surgery"
+        }
+      ],
+      "allocation": "RANDOMIZED",
+      "intervention_model": "PARALLEL",
+      "primary_purpose": "TREATMENT",
+      "masking": "DOUBLE",
+      "primary_completion": "2026-12-14",
+      "primary_completion_type": "ACTUAL",
+      "primary_completion_precision": "DAY",
+      "primary_completion_start": "2026-12-14",
+      "primary_completion_end": "2026-12-14",
+      "days_to_primary_completion": -2,
+      "last_update_posted": "",
+      "has_results": false,
+      "url": "https://clinicaltrials.gov/study/NCT07499674",
+      "ticker": "",
+      "company": "",
+      "expected_readout": "",
+      "expected_readout_date": "",
+      "readout_confidence": "",
+      "source_url": "",
+      "notes": "",
+      "verified_readout": false,
+      "auto_company": null,
+      "guidance_candidates": [],
+      "guidance_candidate_count": 0,
+      "needs_guidance_review": false,
+      "guidance_scan_status": "company_not_mapped"
     },
     {
       "nct": "NCT07543796",
@@ -62629,6 +62372,92 @@
       "guidance_scan_status": "company_not_mapped"
     },
     {
+      "nct": "NCT05859750",
+      "title": "A Study of AK104 With Chemotherapy as First-line Treatment in Patients With Advanced Pancreatic Cancer",
+      "official_title": "A Multicenter, Open-label, Phase II Study of AK104, a PD-1/CTLA-4 Bispecific Antibody, in Combination With Chemotherapy as First-line Treatment in Patients With Locally Advanced Unresectable or Metastatic Pancreatic Cancer",
+      "sponsor": "Akeso",
+      "sponsor_class": "INDUSTRY",
+      "phase": [
+        "PHASE2"
+      ],
+      "status": "ACTIVE_NOT_RECRUITING",
+      "enrollment": 78,
+      "enrollment_type": "ESTIMATED",
+      "conditions": [
+        "Pancreatic Cancer"
+      ],
+      "interventions": [
+        {
+          "name": "AK104",
+          "type": "DRUG",
+          "description": "AK104 (6mg/kg) on day 1, IV, Q2W"
+        },
+        {
+          "name": "AK104",
+          "type": "DRUG",
+          "description": "AK104 (10mg/kg) on day 1, IV, Q2W"
+        },
+        {
+          "name": "Gemcitabine",
+          "type": "DRUG",
+          "description": "Gemcitabine (1000mg/m2) on days 1, 8 and 15, IV, Q4W"
+        },
+        {
+          "name": "Nab-Paclitaxel",
+          "type": "DRUG",
+          "description": "Nab-Paclitaxel (125mg/m2) on days 1, 8 and 15, IV, Q4W"
+        },
+        {
+          "name": "Liposomal Irinotecan, Oxaliplatin, 5-Fluorouracil/Calcium folinate",
+          "type": "DRUG",
+          "description": "liposomal irinotecan 50 mg/m², oxaliplatin 60 mg/m², leucovorin 400 mg/m², and fluorouracil 2400 mg/m², administered sequentially as a continuous intravenous infusion over 46 h"
+        },
+        {
+          "name": "Oxaliplatin + Irinotecan + 5-Fluorouracil/Leucovorin",
+          "type": "DRUG",
+          "description": "oxaliplatin, 85 mg/m²; irinotecan, 180 mg/m²; leucovorin, 400 mg/m²; and fluorouracil, 400 mg/m² given as a bolus followed by 2400 mg per square meter given as a 46-hour continuous infusion, every 2 weeks"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Objective response rate (ORR)",
+          "description": "ORR is the proportion of subjects with CR or PR based on RECIST v1.1",
+          "timeframe": "Up to 2 years"
+        },
+        {
+          "measure": "The number of subjects experiencing adverse events (AEs)",
+          "description": "Incidence and severity of adverse events (AEs) and serious adverse events (SAEs), and clinically significant abnormal laboratory results.",
+          "timeframe": "From the subject signs the ICF to 90 days after the last dose of study treatment."
+        }
+      ],
+      "allocation": "RANDOMIZED",
+      "intervention_model": "PARALLEL",
+      "primary_purpose": "TREATMENT",
+      "masking": "NONE",
+      "primary_completion": "2027-01",
+      "primary_completion_type": "ESTIMATED",
+      "primary_completion_precision": "MONTH",
+      "primary_completion_start": "2027-01-01",
+      "primary_completion_end": "2027-01-31",
+      "days_to_primary_completion": 31,
+      "last_update_posted": "",
+      "has_results": false,
+      "url": "https://clinicaltrials.gov/study/NCT05859750",
+      "ticker": "",
+      "company": "",
+      "expected_readout": "",
+      "expected_readout_date": "",
+      "readout_confidence": "",
+      "source_url": "",
+      "notes": "",
+      "verified_readout": false,
+      "auto_company": null,
+      "guidance_candidates": [],
+      "guidance_candidate_count": 0,
+      "needs_guidance_review": false,
+      "guidance_scan_status": "company_not_mapped"
+    },
+    {
       "nct": "NCT05879055",
       "title": "A Study of PM8002 in Combination With Chemotherapy in Patients With NEN",
       "official_title": "A Phase II Study to Evaluate the Efficacy, Safety and Pharmacokinetics of PM8002 Injection in Combination With Chemotherapy as Second Line Therapy in Unresectable Neuroendocrine Neoplasm",
@@ -65136,6 +64965,72 @@
       "last_update_posted": "",
       "has_results": false,
       "url": "https://clinicaltrials.gov/study/NCT07080034",
+      "ticker": "",
+      "company": "",
+      "expected_readout": "",
+      "expected_readout_date": "",
+      "readout_confidence": "",
+      "source_url": "",
+      "notes": "",
+      "verified_readout": false,
+      "auto_company": null,
+      "guidance_candidates": [],
+      "guidance_candidate_count": 0,
+      "needs_guidance_review": false,
+      "guidance_scan_status": "company_not_mapped"
+    },
+    {
+      "nct": "NCT07114315",
+      "title": "A Study of AK130 in Combination With AK112 for the Treatment of Advanced Pancreatic Cancer",
+      "official_title": "A Phase II Clinical Study of AK130 in Combination With AK112 for the Treatment of Advanced Pancreatic Cancer",
+      "sponsor": "Akeso",
+      "sponsor_class": "INDUSTRY",
+      "phase": [
+        "PHASE2"
+      ],
+      "status": "ACTIVE_NOT_RECRUITING",
+      "enrollment": 43,
+      "enrollment_type": "ACTUAL",
+      "conditions": [
+        "Pancreatic Cancer"
+      ],
+      "interventions": [
+        {
+          "name": "AK112",
+          "type": "DRUG",
+          "description": "Following a predefined dose and date."
+        },
+        {
+          "name": "AK130",
+          "type": "DRUG",
+          "description": "Following a predefined dose and date."
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Number of subjects with adverse events (AEs)",
+          "description": "AE refers to any untoward medical occurrence or deterioration of existing medical event after the subject signed the ICF, whether or not considered related to the study treatment.",
+          "timeframe": "From the time of informed consent signed through 30 days after the last dose of study drug or starting new anti-cancer therapy."
+        },
+        {
+          "measure": "Objective Response Rate (ORR)",
+          "description": "ORR is defined as the proportion of subjects with BOR response of CR or PR (based on RECIST Version 1.1).",
+          "timeframe": "Through study completion, an average of 2 years"
+        }
+      ],
+      "allocation": "RANDOMIZED",
+      "intervention_model": "PARALLEL",
+      "primary_purpose": "TREATMENT",
+      "masking": "NONE",
+      "primary_completion": "2027-01",
+      "primary_completion_type": "ESTIMATED",
+      "primary_completion_precision": "MONTH",
+      "primary_completion_start": "2027-01-01",
+      "primary_completion_end": "2027-01-31",
+      "days_to_primary_completion": 31,
+      "last_update_posted": "",
+      "has_results": false,
+      "url": "https://clinicaltrials.gov/study/NCT07114315",
       "ticker": "",
       "company": "",
       "expected_readout": "",
@@ -71334,6 +71229,67 @@
       "guidance_scan_status": "scanned_no_match"
     },
     {
+      "nct": "NCT06962839",
+      "title": "A Study to Test Whether BI 1815368 Helps People With an Eye Condition Called Diabetic Macular Edema",
+      "official_title": "A Randomised, Double-masked, Placebo-controlled Trial to Evaluate the Efficacy, Safety, and Tolerability of Oral BI 1815368 in Participants With Centre-involved Diabetic Macular Edema for 48 Weeks of Treatment (THULITE)",
+      "sponsor": "Boehringer Ingelheim",
+      "sponsor_class": "INDUSTRY",
+      "phase": [
+        "PHASE2"
+      ],
+      "status": "ACTIVE_NOT_RECRUITING",
+      "enrollment": 152,
+      "enrollment_type": "ACTUAL",
+      "conditions": [
+        "Macular Edema"
+      ],
+      "interventions": [
+        {
+          "name": "BI 1815368",
+          "type": "DRUG",
+          "description": "BI 1815368"
+        },
+        {
+          "name": "Placebo",
+          "type": "DRUG",
+          "description": "Placebo matching BI 1815368"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Occurrence (yes/no) of a gain of ≥10 Early Treatment Diabetic Retinopathy Study (ETDRS) letters compared with baseline in the study eye at Week 48",
+          "description": "With ETDRS letters, the number of letters a patient can correctly read on an ETDRS chart from a distance of 4 meters is measured.",
+          "timeframe": "at baseline, at week 48"
+        }
+      ],
+      "allocation": "RANDOMIZED",
+      "intervention_model": "PARALLEL",
+      "primary_purpose": "TREATMENT",
+      "masking": "QUADRUPLE",
+      "primary_completion": "2027-01-21",
+      "primary_completion_type": "ESTIMATED",
+      "primary_completion_precision": "DAY",
+      "primary_completion_start": "2027-01-21",
+      "primary_completion_end": "2027-01-21",
+      "days_to_primary_completion": 36,
+      "last_update_posted": "",
+      "has_results": false,
+      "url": "https://clinicaltrials.gov/study/NCT06962839",
+      "ticker": "",
+      "company": "",
+      "expected_readout": "",
+      "expected_readout_date": "",
+      "readout_confidence": "",
+      "source_url": "",
+      "notes": "",
+      "verified_readout": false,
+      "auto_company": null,
+      "guidance_candidates": [],
+      "guidance_candidate_count": 0,
+      "needs_guidance_review": false,
+      "guidance_scan_status": "company_not_mapped"
+    },
+    {
       "nct": "NCT07169695",
       "title": "A Study to Compare the Effectiveness and Safety of T1695 Versus Ciclosporin in Participants With Moderate to Severe Vernal Keratoconjunctivitis",
       "official_title": "Efficacy and Safety Assessment of T1695 Ophthalmic Suspension, Versus Ciclosporin Ophthalmic Emulsion, in Participants With Moderate to Severe Vernal Keratoconjunctivitis (VKC)",
@@ -73404,6 +73360,68 @@
       "last_update_posted": "",
       "has_results": false,
       "url": "https://clinicaltrials.gov/study/NCT06656091",
+      "ticker": "",
+      "company": "",
+      "expected_readout": "",
+      "expected_readout_date": "",
+      "readout_confidence": "",
+      "source_url": "",
+      "notes": "",
+      "verified_readout": false,
+      "auto_company": null,
+      "guidance_candidates": [],
+      "guidance_candidate_count": 0,
+      "needs_guidance_review": false,
+      "guidance_scan_status": "company_not_mapped"
+    },
+    {
+      "nct": "NCT06721962",
+      "title": "Treatment of Moderate to Severe Refractory Crohn's Disease",
+      "official_title": "A Phase 1/2a, Open Label, Dose Escalation Study to Evaluate the Safety and Preliminary Efficacy of TRX103 in Subjects With Moderate to Severe Treatment-Refractory Crohn's Disease",
+      "sponsor": "Tr1X, Inc.",
+      "sponsor_class": "INDUSTRY",
+      "phase": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "status": "RECRUITING",
+      "enrollment": 39,
+      "enrollment_type": "ESTIMATED",
+      "conditions": [
+        "Crohns Disease"
+      ],
+      "interventions": [
+        {
+          "name": "TRX103",
+          "type": "BIOLOGICAL",
+          "description": "TRX103 is an investigational research product that may treat and provide long term relief to individuals suffering from Crohn's Disease."
+        },
+        {
+          "name": "Cyclophosphamide",
+          "type": "DRUG",
+          "description": "Low dose cyclophosphamide conditioning."
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "To assess the safety and tolerability of TRX103 infusion in subjects with moderate to severe treatment-refractory Crohn's Disease.",
+          "description": "As measured by:\n\n* Incidence and severity of treatment-emergent adverse events (TEAEs) and treatment-emergent serious adverse events (TESAEs), including CD flares (perforations, abscesses).\n* Incidence of infections, either bacterial, fungal or viral.\n* The safety of TRX103 determined by negative Replication Competent Lentivirus (RCL) at approximately 3-months, 6-months, and 12-months.",
+          "timeframe": "From baseline until 12 months post TRX103 infusion."
+        }
+      ],
+      "allocation": "NON_RANDOMIZED",
+      "intervention_model": "SEQUENTIAL",
+      "primary_purpose": "TREATMENT",
+      "masking": "NONE",
+      "primary_completion": "2027-01-30",
+      "primary_completion_type": "ESTIMATED",
+      "primary_completion_precision": "DAY",
+      "primary_completion_start": "2027-01-30",
+      "primary_completion_end": "2027-01-30",
+      "days_to_primary_completion": 45,
+      "last_update_posted": "",
+      "has_results": false,
+      "url": "https://clinicaltrials.gov/study/NCT06721962",
       "ticker": "",
       "company": "",
       "expected_readout": "",
@@ -79991,6 +80009,68 @@
       "last_update_posted": "",
       "has_results": false,
       "url": "https://clinicaltrials.gov/study/NCT07889284",
+      "ticker": "",
+      "company": "",
+      "expected_readout": "",
+      "expected_readout_date": "",
+      "readout_confidence": "",
+      "source_url": "",
+      "notes": "",
+      "verified_readout": false,
+      "auto_company": null,
+      "guidance_candidates": [],
+      "guidance_candidate_count": 0,
+      "needs_guidance_review": false,
+      "guidance_scan_status": "company_not_mapped"
+    },
+    {
+      "nct": "NCT07997418",
+      "title": "Efficacy and Safety of Single Dose Caffeine Injection in Accelerating Anesthesia Recovery From Sevoflurane General Anesthesia",
+      "official_title": "A Randomized, Placebo-Controlled, Cross-over, Pivotal Phase 2 Study in ASA I or II Subjects to Assess the Safety and Efficacy of a Single Dose of OYE-101 in Accelerating Anesthesia Emergence From Sevoflurane General Anesthesia",
+      "sponsor": "Oye Therapeutics, Inc.",
+      "sponsor_class": "INDUSTRY",
+      "phase": [
+        "PHASE2"
+      ],
+      "status": "RECRUITING",
+      "enrollment": 45,
+      "enrollment_type": "ESTIMATED",
+      "conditions": [
+        "Anesthesia Recovery Period",
+        "General Anesthetic"
+      ],
+      "interventions": [
+        {
+          "name": "caffeine injection",
+          "type": "DRUG",
+          "description": "a novel intravenous (IV) caffeine formulation with enhanced solubility (caffeine injection \\[C-NaB\\]) to permit administration of a suitable adult dose"
+        },
+        {
+          "name": "Placebo Control",
+          "type": "DRUG",
+          "description": "normal saline placebo"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Time to wake as measured by return of gag reflex under a simulated surgery with sevoflurane general anesthesia using a crossover design in ASA I or II subjects.",
+          "description": "In the operating room where the simulated surgery is conducted and after one hour of sevoflurane general anesthesia has been completed based upon bispectral index (BIS) targeted depth of anesthesia, sevoflurane is discontinued and when the BIS achieves a level of 60, study drug is administered as an intravenous push. The time to wake is then measured as the time from end of study drug administration (Time 0 or T0) to the time the anesthesiologist deems that the gag reflex has returned based upon evidence of patient response to the laryngeal mask airway (LMA). Anesthesia assessment occurs every minute post end of study administration till gag reflex or other signs of awakening (eye opening and response to commands) is noted. At this time of gag reflex return, removal of the LMA is warranted and the subject may be transferred to the post-anesthesia care unit.",
+          "timeframe": "Time from the end of study drug administration to the time that gag reflex has returned recorded in minutes/seconds using a single clock. It is expected than the time to gag reflex will be less than 30 minutes."
+        }
+      ],
+      "allocation": "RANDOMIZED",
+      "intervention_model": "CROSSOVER",
+      "primary_purpose": "TREATMENT",
+      "masking": "QUADRUPLE",
+      "primary_completion": "2027-02",
+      "primary_completion_type": "ESTIMATED",
+      "primary_completion_precision": "MONTH",
+      "primary_completion_start": "2027-02-01",
+      "primary_completion_end": "2027-02-28",
+      "days_to_primary_completion": 60,
+      "last_update_posted": "",
+      "has_results": false,
+      "url": "https://clinicaltrials.gov/study/NCT07997418",
       "ticker": "",
       "company": "",
       "expected_readout": "",
@@ -87440,6 +87520,68 @@
       "guidance_scan_status": "company_not_mapped"
     },
     {
+      "nct": "NCT07997678",
+      "title": "Safety, Tolerability, and Pharmacokinetics of GR1802 Injection in Adolescents and Children With Moderate-to-Severe Atopic Dermatitis",
+      "official_title": "A Multicenter, Single-Arm, Open-Label Phase Ib/IIa Clinical Trial to Evaluate the Tolerability, Safety, and Pharmacokinetics of Multiple Subcutaneous Doses of GR1802 Injection in Adolescents and Children With Moderate-to-Severe Atopic Dermatitis",
+      "sponsor": "Genrix (Shanghai) Biopharmaceutical Co., Ltd.",
+      "sponsor_class": "INDUSTRY",
+      "phase": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "status": "ACTIVE_NOT_RECRUITING",
+      "enrollment": 48,
+      "enrollment_type": "ACTUAL",
+      "conditions": [
+        "Atopic Dermatitis (AD)"
+      ],
+      "interventions": [
+        {
+          "name": "GR1802 injection",
+          "type": "BIOLOGICAL",
+          "description": "Pre-filled syringe (150 mg/1 mL or 300 mg/2 mL) administered via subcutaneous injection into the abdomen (alternating quadrants) every 2 weeks for 8 doses."
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Incidence and Severity of Treatment-Emergent Adverse Events (TEAEs) and Serious Adverse Events (SAEs)",
+          "description": "Percentage of participants experiencing TEAEs, SAEs, and injection-site reactions, graded according to NCI CTCAE v5.0.",
+          "timeframe": "From Day 1 through Week 24 (Day 169)"
+        },
+        {
+          "measure": "Incidence of Clinically Significant Abnormalities in Laboratory Tests, Vital Signs, and 12-Lead Electrocardiogram (ECG)",
+          "description": "Percentage of participants with clinically significant post-baseline abnormalities in hematology, clinical chemistry, urinalysis, vital signs, or 12-lead ECG parameters.",
+          "timeframe": "From Day 1 through Week 24 (Day 169)"
+        }
+      ],
+      "allocation": "NON_RANDOMIZED",
+      "intervention_model": "SEQUENTIAL",
+      "primary_purpose": "TREATMENT",
+      "masking": "NONE",
+      "primary_completion": "2027-02-28",
+      "primary_completion_type": "ESTIMATED",
+      "primary_completion_precision": "DAY",
+      "primary_completion_start": "2027-02-28",
+      "primary_completion_end": "2027-02-28",
+      "days_to_primary_completion": 74,
+      "last_update_posted": "",
+      "has_results": false,
+      "url": "https://clinicaltrials.gov/study/NCT07997678",
+      "ticker": "",
+      "company": "",
+      "expected_readout": "",
+      "expected_readout_date": "",
+      "readout_confidence": "",
+      "source_url": "",
+      "notes": "",
+      "verified_readout": false,
+      "auto_company": null,
+      "guidance_candidates": [],
+      "guidance_candidate_count": 0,
+      "needs_guidance_review": false,
+      "guidance_scan_status": "company_not_mapped"
+    },
+    {
       "nct": "NCT02531516",
       "title": "An Efficacy and Safety Study of JNJ-56021927 (Apalutamide) in High-risk Prostate Cancer Subjects Receiving Primary Radiation Therapy: ATLAS",
       "official_title": "ATLAS: A Randomized, Double-blind, Placebo-controlled Phase 3 Study of JNJ-56021927 in Subjects With High-risk, Localized or Locally Advanced Prostate Cancer Receiving Treatment With Primary Radiation Therapy",
@@ -90172,6 +90314,62 @@
       "last_update_posted": "",
       "has_results": false,
       "url": "https://clinicaltrials.gov/study/NCT06466135",
+      "ticker": "",
+      "company": "",
+      "expected_readout": "",
+      "expected_readout_date": "",
+      "readout_confidence": "",
+      "source_url": "",
+      "notes": "",
+      "verified_readout": false,
+      "auto_company": null,
+      "guidance_candidates": [],
+      "guidance_candidate_count": 0,
+      "needs_guidance_review": false,
+      "guidance_scan_status": "company_not_mapped"
+    },
+    {
+      "nct": "NCT06496243",
+      "title": "Impact of Obicetrapib and Obicetrapib Plus Repatha on Lp(a) Levels",
+      "official_title": "A Phase 2 Study to Evaluate the Effect of Obicetrapib Alone and in Combination With Evolocumab (Repatha®) on Lipoprotein (a) in Patients With Mild Dyslipidemia: The VINCENT Study",
+      "sponsor": "NewAmsterdam Pharma",
+      "sponsor_class": "INDUSTRY",
+      "phase": [
+        "PHASE2"
+      ],
+      "status": "ACTIVE_NOT_RECRUITING",
+      "enrollment": 69,
+      "enrollment_type": "ESTIMATED",
+      "conditions": [
+        "Dyslipidemias"
+      ],
+      "interventions": [
+        {
+          "name": "obicetrapib 10 mg + obicetrapib/evolocumab 140 mg Q 2 weeks",
+          "type": "DRUG",
+          "description": "10 mg obicetrapib for 8 weeks followed by 10 mg obicetrapib/ 140 mg evolocumab (every 2 weeks) combination for 8 weeks"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "To evaluate the effect of evolocumab in combination with obicetrapib on lipoprotein (a) (Lp[a]).",
+          "description": "Lp(a) change on combination therapy",
+          "timeframe": "16 weeks from baseline; 8 weeks on combination therapy"
+        }
+      ],
+      "allocation": "NA",
+      "intervention_model": "SEQUENTIAL",
+      "primary_purpose": "TREATMENT",
+      "masking": "NONE",
+      "primary_completion": "2027-03",
+      "primary_completion_type": "ESTIMATED",
+      "primary_completion_precision": "MONTH",
+      "primary_completion_start": "2027-03-01",
+      "primary_completion_end": "2027-03-31",
+      "days_to_primary_completion": 90,
+      "last_update_posted": "",
+      "has_results": false,
+      "url": "https://clinicaltrials.gov/study/NCT06496243",
       "ticker": "",
       "company": "",
       "expected_readout": "",
@@ -130925,7 +131123,7 @@
         "PHASE3"
       ],
       "status": "RECRUITING",
-      "enrollment": 200,
+      "enrollment": 260,
       "enrollment_type": "ESTIMATED",
       "conditions": [
         "Hypercholesterolaemia"
@@ -131385,6 +131583,117 @@
       "last_update_posted": "",
       "has_results": false,
       "url": "https://clinicaltrials.gov/study/NCT06111638",
+      "ticker": "",
+      "company": "",
+      "expected_readout": "",
+      "expected_readout_date": "",
+      "readout_confidence": "",
+      "source_url": "",
+      "notes": "",
+      "verified_readout": false,
+      "auto_company": null,
+      "guidance_candidates": [],
+      "guidance_candidate_count": 0,
+      "needs_guidance_review": false,
+      "guidance_scan_status": "company_not_mapped"
+    },
+    {
+      "nct": "NCT06430801",
+      "title": "A Study to Evaluate the Efficacy and Safety of Tulisokibart (MK-7240) in Participants With Moderate to Severe Crohn's Disease (MK-7240-008)",
+      "official_title": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled Program to Evaluate the Efficacy and Safety of Tulisokibart in Participants With Moderately to Severely Active Crohn's Disease",
+      "sponsor": "Merck Sharp & Dohme LLC",
+      "sponsor_class": "INDUSTRY",
+      "phase": [
+        "PHASE3"
+      ],
+      "status": "RECRUITING",
+      "enrollment": 1200,
+      "enrollment_type": "ESTIMATED",
+      "conditions": [
+        "Crohn's Disease"
+      ],
+      "interventions": [
+        {
+          "name": "IV Tulisokibart",
+          "type": "DRUG",
+          "description": "Humanized monoclonal antibody that binds human tumor necrosis factor-like cytokine 1A (TL1A), administered intravenously"
+        },
+        {
+          "name": "SC Tulisokibart",
+          "type": "DRUG",
+          "description": "Humanized monoclonal antibody that binds human TL1A, administered subcutaneously"
+        },
+        {
+          "name": "IV Placebo",
+          "type": "OTHER",
+          "description": "Placebo matching IV tulisokibart"
+        },
+        {
+          "name": "SC Placebo",
+          "type": "OTHER",
+          "description": "Placebo matching SC tulisokibart"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Study 1 [US/FDA Only]: Percentage of Participants Achieving Clinical Remission per Crohn's Disease Activity Index (CDAI) Score at Week 52",
+          "description": "The percentage of participants achieving clinical remission, as defined by CDAI score \\<150 for Study 1 will be presented.",
+          "timeframe": "Week 52"
+        },
+        {
+          "measure": "Study 1 [EU/EMA Only]: Percentage of Participants Achieving Clinical Remission per Stool Frequency and Abdominal Pain Score at Week 52",
+          "description": "The percentage of participants achieving clinical remission per stool frequency/abdominal pain score (SF/APS), as defined by average daily SF ≤2.8 and average daily APS ≤1.0 and both not greater than baseline for Study 1 will be presented.",
+          "timeframe": "Week 52"
+        },
+        {
+          "measure": "Study 1: Percentage of Participants Achieving Endoscopic Response at Week 52",
+          "description": "The percentage of participants achieving endoscopic response, as defined by a ≥50% decrease in Simplified endoscopic score for Crohn's disease (SES-CD) from baseline for Study 1 will be presented.",
+          "timeframe": "Week 52"
+        },
+        {
+          "measure": "Study 1 [US/FDA Only]: Percentage of Participants Achieving Clinical Remission per CDAI Score at Week 12",
+          "description": "The percentage of participants achieving clinical remission, as defined by CDAI score \\<150 for Study 1 will be presented.",
+          "timeframe": "Week 12"
+        },
+        {
+          "measure": "Study 1 [EU/EMA Only]: Percentage of Participants Achieving Clinical Remission per Stool Frequency and Abdominal Pain Score at Week 12",
+          "description": "The percentage of participants achieving clinical remission per SF/APS, as defined by average daily SF ≤2.8 and average daily APS ≤1.0 and both not greater than baseline for Study 1 will be presented.",
+          "timeframe": "Week 12"
+        },
+        {
+          "measure": "Study 1: Percentage of Participants Achieving Endoscopic Response at Week 12",
+          "description": "The percentage of participants achieving endoscopic response, as defined by a ≥50% decrease in SES-CD from baseline for Study 1 will be presented.",
+          "timeframe": "Week 12"
+        },
+        {
+          "measure": "Study 2 [US/FDA Only]: Percentage of Participants Achieving Clinical Remission per CDAI Score at Week 12",
+          "description": "The percentage of participants achieving clinical remission, as defined by CDAI score \\<150 for Study 2 will be presented.",
+          "timeframe": "Week 12"
+        },
+        {
+          "measure": "Study 2 [EU/EMA Only]: Percentage of Participants Achieving Clinical Remission per Stool Frequency and Abdominal Pain Score at Week 12",
+          "description": "The percentage of participants achieving clinical remission per SF/APS, as defined by average daily SF ≤2.8 and average daily APS ≤1.0 and both not greater than baseline for Study 2 will be presented.",
+          "timeframe": "Week 12"
+        },
+        {
+          "measure": "Study 2: Percentage of Participants Achieving Endoscopic Response at Week 12",
+          "description": "The percentage of participants achieving endoscopic response, as defined by a ≥50% decrease in SES-CD from baseline for Study 2 will be presented.",
+          "timeframe": "Week 12"
+        }
+      ],
+      "allocation": "RANDOMIZED",
+      "intervention_model": "PARALLEL",
+      "primary_purpose": "TREATMENT",
+      "masking": "QUADRUPLE",
+      "primary_completion": "2027-05-30",
+      "primary_completion_type": "ESTIMATED",
+      "primary_completion_precision": "DAY",
+      "primary_completion_start": "2027-05-30",
+      "primary_completion_end": "2027-05-30",
+      "days_to_primary_completion": 165,
+      "last_update_posted": "",
+      "has_results": false,
+      "url": "https://clinicaltrials.gov/study/NCT06430801",
       "ticker": "",
       "company": "",
       "expected_readout": "",
@@ -138541,6 +138850,136 @@
       "last_update_posted": "",
       "has_results": false,
       "url": "https://clinicaltrials.gov/study/NCT06927999",
+      "ticker": "",
+      "company": "",
+      "expected_readout": "",
+      "expected_readout_date": "",
+      "readout_confidence": "",
+      "source_url": "",
+      "notes": "",
+      "verified_readout": false,
+      "auto_company": null,
+      "guidance_candidates": [],
+      "guidance_candidate_count": 0,
+      "needs_guidance_review": false,
+      "guidance_scan_status": "outside_scan_window"
+    },
+    {
+      "nct": "NCT06943820",
+      "title": "AK129 Combination Therapy for Advanced Solid Tumors",
+      "official_title": "A Phase Ib/II Study of Anti-PD-1/LAG-3 Bispecific Antibody AK129 Combinations in Advanced Solid Tumors",
+      "sponsor": "Akeso",
+      "sponsor_class": "INDUSTRY",
+      "phase": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "status": "ACTIVE_NOT_RECRUITING",
+      "enrollment": 51,
+      "enrollment_type": "ACTUAL",
+      "conditions": [
+        "Non-small Cell Lung Cancer Stage IIIB/IV",
+        "Head and Neck Squamous Cell Carcinoma (HNSCC)",
+        "Colorectal Adenocarcinoma",
+        "Advanced Solid Tumors"
+      ],
+      "interventions": [
+        {
+          "name": "AK129(dose 1)",
+          "type": "DRUG",
+          "description": "IV infusion"
+        },
+        {
+          "name": "Pemetrexed",
+          "type": "DRUG",
+          "description": "IV infusion;500mg/m2"
+        },
+        {
+          "name": "Paclitaxel",
+          "type": "DRUG",
+          "description": "IV infusion;175mg/m2"
+        },
+        {
+          "name": "Carboplatin",
+          "type": "DRUG",
+          "description": "IV infusion;AUC 5"
+        },
+        {
+          "name": "AK129(dose 2)",
+          "type": "DRUG",
+          "description": "IV infusion"
+        },
+        {
+          "name": "Docetaxel",
+          "type": "DRUG",
+          "description": "IV infusion;75mg/m2"
+        },
+        {
+          "name": "Cis-platinum",
+          "type": "DRUG",
+          "description": "IV infusion;100 mg/m2"
+        },
+        {
+          "name": "5-FU (5-fluorouracil)",
+          "type": "DRUG",
+          "description": "IV infusion;1000 mg/m2"
+        },
+        {
+          "name": "Cetuximab",
+          "type": "DRUG",
+          "description": "IV infusion;400mg/m2/ 250mg/m2"
+        },
+        {
+          "name": "Paclitaxel",
+          "type": "DRUG",
+          "description": "IV infusion;80mg/m2"
+        },
+        {
+          "name": "Docetaxel",
+          "type": "DRUG",
+          "description": "IV infusion;35mg/m2"
+        },
+        {
+          "name": "Chemotherapy",
+          "type": "DRUG",
+          "description": "IV infusion"
+        },
+        {
+          "name": "AK129(RP2D)",
+          "type": "DRUG",
+          "description": "IV infusion"
+        },
+        {
+          "name": "Penpulimab",
+          "type": "DRUG",
+          "description": "IV infusion;200mg"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Frequency and severity of adverse events (AEs) ,Clinically significant abnormal laboratory results",
+          "description": "Frequency and severity of AEs and clinically significant abnormal laboratory results for all arms in phase Ib/II.",
+          "timeframe": "Up to approximately 2 years"
+        },
+        {
+          "measure": "Overall Response Rate (ORR)",
+          "description": "ORR is the proportion of subjects with complete response(CR) or partial response(PR) for all arms in phase II , based on RECIST v1.1.",
+          "timeframe": "Up to approximately 2 years"
+        }
+      ],
+      "allocation": "RANDOMIZED",
+      "intervention_model": "PARALLEL",
+      "primary_purpose": "TREATMENT",
+      "masking": "NONE",
+      "primary_completion": "2027-06",
+      "primary_completion_type": "ESTIMATED",
+      "primary_completion_precision": "MONTH",
+      "primary_completion_start": "2027-06-01",
+      "primary_completion_end": "2027-06-30",
+      "days_to_primary_completion": 181,
+      "last_update_posted": "",
+      "has_results": false,
+      "url": "https://clinicaltrials.gov/study/NCT06943820",
       "ticker": "",
       "company": "",
       "expected_readout": "",
@@ -159002,8 +159441,8 @@
         "PHASE3"
       ],
       "status": "ACTIVE_NOT_RECRUITING",
-      "enrollment": 402,
-      "enrollment_type": "ESTIMATED",
+      "enrollment": 409,
+      "enrollment_type": "ACTUAL",
       "conditions": [
         "Advanced Urothelial Carcinoma"
       ],
@@ -163173,67 +163612,6 @@
       "last_update_posted": "",
       "has_results": false,
       "url": "https://clinicaltrials.gov/study/NCT04077099",
-      "ticker": "",
-      "company": "",
-      "expected_readout": "",
-      "expected_readout_date": "",
-      "readout_confidence": "",
-      "source_url": "",
-      "notes": "",
-      "verified_readout": false,
-      "auto_company": null,
-      "guidance_candidates": [],
-      "guidance_candidate_count": 0,
-      "needs_guidance_review": false,
-      "guidance_scan_status": "outside_scan_window"
-    },
-    {
-      "nct": "NCT05897320",
-      "title": "A Study of Eptinezumab in Pediatric Participants With Episodic Migraine",
-      "official_title": "Interventional, Randomised, Double-blind, Parallel-group, Placebo-controlled Study to Evaluate the Efficacy and Safety of Intravenous (IV) Eptinezumab in Paediatric Patients (6 to 17 Years) for the Preventive Treatment of Episodic Migraine",
-      "sponsor": "H. Lundbeck A/S",
-      "sponsor_class": "INDUSTRY",
-      "phase": [
-        "PHASE3"
-      ],
-      "status": "RECRUITING",
-      "enrollment": 315,
-      "enrollment_type": "ESTIMATED",
-      "conditions": [
-        "Episodic Migraine"
-      ],
-      "interventions": [
-        {
-          "name": "Eptinezumab",
-          "type": "DRUG",
-          "description": "Solution for infusion"
-        },
-        {
-          "name": "Placebo",
-          "type": "DRUG",
-          "description": "Solution for infusion"
-        }
-      ],
-      "primary_outcomes": [
-        {
-          "measure": "Change From Baseline in the Number of Monthly Migraine Days (MMDs) Averaged Over Weeks 1-12",
-          "description": "",
-          "timeframe": "Baseline, Weeks 1-12"
-        }
-      ],
-      "allocation": "RANDOMIZED",
-      "intervention_model": "PARALLEL",
-      "primary_purpose": "TREATMENT",
-      "masking": "QUADRUPLE",
-      "primary_completion": "2027-07-06",
-      "primary_completion_type": "ESTIMATED",
-      "primary_completion_precision": "DAY",
-      "primary_completion_start": "2027-07-06",
-      "primary_completion_end": "2027-07-06",
-      "days_to_primary_completion": 202,
-      "last_update_posted": "",
-      "has_results": false,
-      "url": "https://clinicaltrials.gov/study/NCT05897320",
       "ticker": "",
       "company": "",
       "expected_readout": "",
@@ -168761,6 +169139,67 @@
       "guidance_scan_status": "outside_scan_window"
     },
     {
+      "nct": "NCT05897320",
+      "title": "A Study of Eptinezumab in Pediatric Participants With Episodic Migraine",
+      "official_title": "Interventional, Randomised, Double-blind, Parallel-group, Placebo-controlled Study to Evaluate the Efficacy and Safety of Intravenous (IV) Eptinezumab in Paediatric Patients (6 to 17 Years) for the Preventive Treatment of Episodic Migraine",
+      "sponsor": "H. Lundbeck A/S",
+      "sponsor_class": "INDUSTRY",
+      "phase": [
+        "PHASE3"
+      ],
+      "status": "RECRUITING",
+      "enrollment": 315,
+      "enrollment_type": "ESTIMATED",
+      "conditions": [
+        "Episodic Migraine"
+      ],
+      "interventions": [
+        {
+          "name": "Eptinezumab",
+          "type": "DRUG",
+          "description": "Solution for infusion"
+        },
+        {
+          "name": "Placebo",
+          "type": "DRUG",
+          "description": "Solution for infusion"
+        }
+      ],
+      "primary_outcomes": [
+        {
+          "measure": "Change From Baseline in the Number of Monthly Migraine Days (MMDs) Averaged Over Weeks 1-12",
+          "description": "",
+          "timeframe": "Baseline, Weeks 1-12"
+        }
+      ],
+      "allocation": "RANDOMIZED",
+      "intervention_model": "PARALLEL",
+      "primary_purpose": "TREATMENT",
+      "masking": "QUADRUPLE",
+      "primary_completion": "2027-07-31",
+      "primary_completion_type": "ESTIMATED",
+      "primary_completion_precision": "DAY",
+      "primary_completion_start": "2027-07-31",
+      "primary_completion_end": "2027-07-31",
+      "days_to_primary_completion": 227,
+      "last_update_posted": "",
+      "has_results": false,
+      "url": "https://clinicaltrials.gov/study/NCT05897320",
+      "ticker": "",
+      "company": "",
+      "expected_readout": "",
+      "expected_readout_date": "",
+      "readout_confidence": "",
+      "source_url": "",
+      "notes": "",
+      "verified_readout": false,
+      "auto_company": null,
+      "guidance_candidates": [],
+      "guidance_candidate_count": 0,
+      "needs_guidance_review": false,
+      "guidance_scan_status": "outside_scan_window"
+    },
+    {
       "nct": "NCT06343311",
       "title": "T-Cell Therapy (EB103) in Adults With Relapsed/Refractory B-Cell Non-Hodgkin's Lymphoma (NHL)",
       "official_title": "An Open-Label, Dose Escalation, Multi-Center Phase I/II Clinical Trial of EB103 T-Cell Therapy in Adults With Relapsed/Refractory (R/R) B-Cell Non-Hodgkin's Lymphoma (NHL)",
@@ -173911,72 +174350,6 @@
       "last_update_posted": "",
       "has_results": false,
       "url": "https://clinicaltrials.gov/study/NCT07110571",
-      "ticker": "",
-      "company": "",
-      "expected_readout": "",
-      "expected_readout_date": "",
-      "readout_confidence": "",
-      "source_url": "",
-      "notes": "",
-      "verified_readout": false,
-      "auto_company": null,
-      "guidance_candidates": [],
-      "guidance_candidate_count": 0,
-      "needs_guidance_review": false,
-      "guidance_scan_status": "outside_scan_window"
-    },
-    {
-      "nct": "NCT07114315",
-      "title": "A Study of AK130 in Combination With AK112 for the Treatment of Advanced Pancreatic Cancer",
-      "official_title": "A Phase II Clinical Study of AK130 in Combination With AK112 for the Treatment of Advanced Pancreatic Cancer",
-      "sponsor": "Akeso",
-      "sponsor_class": "INDUSTRY",
-      "phase": [
-        "PHASE2"
-      ],
-      "status": "RECRUITING",
-      "enrollment": 160,
-      "enrollment_type": "ESTIMATED",
-      "conditions": [
-        "Pancreatic Cancer"
-      ],
-      "interventions": [
-        {
-          "name": "AK112",
-          "type": "DRUG",
-          "description": "Following a predefined dose and date."
-        },
-        {
-          "name": "AK130",
-          "type": "DRUG",
-          "description": "Following a predefined dose and date."
-        }
-      ],
-      "primary_outcomes": [
-        {
-          "measure": "Number of subjects with adverse events (AEs)",
-          "description": "AE refers to any untoward medical occurrence or deterioration of existing medical event after the subject signed the ICF, whether or not considered related to the study treatment.",
-          "timeframe": "From the time of informed consent signed through 30 days after the last dose of study drug or starting new anti-cancer therapy."
-        },
-        {
-          "measure": "Objective Response Rate (ORR)",
-          "description": "ORR is defined as the proportion of subjects with BOR response of CR or PR (based on RECIST Version 1.1).",
-          "timeframe": "Through study completion, an average of 2 years"
-        }
-      ],
-      "allocation": "RANDOMIZED",
-      "intervention_model": "PARALLEL",
-      "primary_purpose": "TREATMENT",
-      "masking": "NONE",
-      "primary_completion": "2027-08",
-      "primary_completion_type": "ESTIMATED",
-      "primary_completion_precision": "MONTH",
-      "primary_completion_start": "2027-08-01",
-      "primary_completion_end": "2027-08-31",
-      "days_to_primary_completion": 243,
-      "last_update_posted": "",
-      "has_results": false,
-      "url": "https://clinicaltrials.gov/study/NCT07114315",
       "ticker": "",
       "company": "",
       "expected_readout": "",
